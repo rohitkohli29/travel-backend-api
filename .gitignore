@@ -8,7 +8,6 @@ npm-debug.log
 logs
 
 # Ignore the .env file
-.env
 
 # Ignore node_modules directory
 node_modules
@@ -20,10 +19,14 @@ yarn-debug.log*
 yarn-error.log*
 
 # Ignore IDE and editor-specific files and directories
-.vscode/
 .idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
